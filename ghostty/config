@@ -1,0 +1,141 @@
+# This is the configuration file for Ghostty.
+#
+# This template file has been automatically created at the following
+# path since Ghostty couldn't find any existing config files on your system:
+#
+#   /Users/alvinleung/Library/Application Support/com.mitchellh.ghostty/config
+#
+# The template does not set any default options, since Ghostty ships
+# with sensible defaults for all options. Users should only need to set
+# options that they want to change from the default.
+#
+# Run `ghostty +show-config --default --docs` to view a list of
+# all available config options and their default values.
+#
+# Additionally, each config option is also explained in detail
+# on Ghostty's website, at https://ghostty.org/docs/config.
+
+# Config syntax crash course
+# ==========================
+# # The config file consists of simple key-value pairs,
+# # separated by equals signs
+# font-family = Iosevka
+# window-padding-x = 2
+#
+# # Spacing around the equals sign does not matter.
+# # All of these are identical:
+# key=value
+# key= value
+# key =value
+# key = value
+#
+# # Any line beginning with a # is a comment. It's not possible to put
+# # a comment after a config option, since it would be interpreted as a
+# # part of the value. For example, this will have a value of "#123abc":
+# background = #123abc
+#
+# # Empty values are used to reset config keys to default.
+# key =
+#
+# # Some config options have unique syntaxes for their value,
+# # which is explained in the docs for that config option.
+# # Just for example:
+# resize-overlay-duration = 4s 200ms
+
+# Mac terminal style
+
+adjust-cell-width = 0
+adjust-font-baseline = 0
+adjust-cell-height = 0
+
+# for bracket highlighting
+adjust-underline-position = 4 
+ 
+
+font-thicken = true
+font-size = 12
+
+window-padding-x = 4
+
+title = " "
+macos-titlebar-proxy-icon = hidden
+
+cursor-color = #B62EB2
+cursor-style = block
+cursor-style-blink = false
+adjust-cursor-thickness = 2
+shell-integration-features = no-cursor
+
+
+window-colorspace = display-p3
+
+
+# The theme that is closest to neovim
+# theme =  Dark+
+# theme =  ayu
+# theme =  Dark Modern
+# theme =  FontEndDelight
+# theme = Horizon
+# theme = Raycast_Dark
+# theme = rose-pine
+# theme = xcodedark
+# theme = xcodedarkhc
+theme = mellow
+
+
+# send ctrl-[0-9] for tmux tab switching
+keybind = ctrl+one=esc:[27;5;49~
+keybind = ctrl+two=esc:[27;5;50~
+keybind = ctrl+three=esc:[27;5;51~
+keybind = ctrl+four=esc:[27;5;52~
+keybind = ctrl+five=esc:[27;5;53~
+keybind = ctrl+six=esc:[27;5;54~
+keybind = ctrl+seven=esc:[27;5;55~
+keybind = ctrl+eight=esc:[27;5;56~
+keybind = ctrl+nine=esc:[27;5;57~
+keybind = ctrl+zero=esc:[27;5;48~
+
+# for sending "ctrl+shift+\" for tmux vertical split
+keybind = ctrl+shift+backslash=text:\x02\\
+
+# for sending "ctrl+shift+[hjkl]" for resizing split
+keybind = ctrl+shift+h=text:\x02h
+keybind = ctrl+shift+j=text:\x02j
+keybind = ctrl+shift+k=text:\x02k
+keybind = ctrl+shift+l=text:\x02l
+
+
+# attempting to make cmd c work for nvim
+keybind = performable:super+c=copy_to_clipboard
+
+# for "cmd+/" commenting, custom configuration in neovim would recognize this
+keybind = cmd+/=text:gt
+
+# to enable "cmd+." for code action
+keybind = "cmd+.=text: ca"
+
+# to enable "cmd+j" for terminal toggle
+keybind = "cmd+j=text:\x14"
+
+# to enable "cmd+r" for within buffer
+keybind = "cmd+r=text:rr"
+
+# bind to fzf files
+keybind = "cmd+f=text:fzfd .\x0A"
+keybind = "cmd+shift+f=text:fzfd /\x0A"
+
+# bind to fzf tux files
+keybind = "ctrl+f=text: tf\x0A"
+
+macos-option-as-alt=true
+
+
+
+
+
+
+
+
+
+
+font-family = "MesloLGM Nerd Font Mono"

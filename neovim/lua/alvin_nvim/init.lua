@@ -1,0 +1,5 @@
+require("alvin_nvim.remap")
+require("alvin_nvim.packer")
+-- require("alvin_nvim.lazy_setup")
+require("alvin_nvim.set")
+require("alvin_nvim.ai-keys-do-not-push")

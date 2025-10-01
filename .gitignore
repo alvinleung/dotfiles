@@ -1,0 +1,33 @@
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+
+# Shell history files (don't sync these)
+.zsh_history
+.bash_history
+*_history
+
+# Fish shell - ignore only these
+fish/fishd.*
+fish/fish_variables
+
+# Zsh - ignore only these
+.zcompdump*
+.zsh_sessions/
+
+# Cache and temporary files
+.cache/
+*.log
+
+# Environment variables with secrets
+.env

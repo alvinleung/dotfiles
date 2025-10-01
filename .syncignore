@@ -1,0 +1,18 @@
+# Sync Ignore File
+# Works like .gitignore - add patterns for files/directories to skip during sync
+# Lines starting with # are comments
+# Empty lines are ignored
+
+# Example: Ignore all .local files
+# *.local
+
+# Example: Ignore specific config files
+# credentials.fish
+# secrets.conf
+
+# Example: Ignore by partial path match
+# private/
+# .env
+
+
+ai-keys-do-not-push.lua
