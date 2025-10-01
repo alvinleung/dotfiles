@@ -1,0 +1,22 @@
+-- SEE: https://github.com/HiPhish/rainbow-delimiters.nvim
+
+require('rainbow-delimiters.setup').setup {
+  strategy = {
+    [''] = 'rainbow-delimiters.strategy.global',
+    vim = 'rainbow-delimiters.strategy.local',
+  },
+  query = {
+    [''] = 'rainbow-delimiters',
+    tsx = 'rainbow-parens',
+    typescript = 'rainbow-parens',
+  },
+  priority = {
+    [''] = 110,
+    lua = 210,
+  },
+  highlight = {
+    'RainbowYellow',
+    'RainbowViolet',
+    'RainbowBlue',
+  },
+}

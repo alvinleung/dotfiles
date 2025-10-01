@@ -92,6 +92,12 @@ sync_neovim() {
         echo "📁 Copying lua directory..."
         cp -r "$nvim_config_dir/lua" "$DOTFILES_DIR/neovim/"
     fi
+
+    # Copy after directory if it exists
+    if [[ -d "$nvim_config_dir/after" ]]; then
+        echo "📁 Copying after directory..."
+        cp -r "$nvim_config_dir/after" "$DOTFILES_DIR/neovim/"
+    fi
 }
 
 sync_tmux() {
@@ -222,6 +228,10 @@ install_neovim() {
 
     if [[ -d "$SCRIPT_DIR/neovim/lua" ]]; then
         cp -r "$SCRIPT_DIR/neovim/lua" "$HOME/.config/nvim/"
+    fi
+
+    if [[ -d "$SCRIPT_DIR/neovim/after" ]]; then
+        cp -r "$SCRIPT_DIR/neovim/after" "$HOME/.config/nvim/"
     fi
 }
 

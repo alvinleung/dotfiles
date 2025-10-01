@@ -21,6 +21,10 @@ install_neovim() {
     if [[ -d "$SCRIPT_DIR/neovim/lua" ]]; then
         cp -r "$SCRIPT_DIR/neovim/lua" "$HOME/.config/nvim/"
     fi
+
+    if [[ -d "$SCRIPT_DIR/neovim/after" ]]; then
+        cp -r "$SCRIPT_DIR/neovim/after" "$HOME/.config/nvim/"
+    fi
 }
 
 install_tmux() {
